@@ -1,0 +1,78 @@
+body {
+     background-color: #ffffff;
+  color: #212529; /* Bootstrap default text color */
+}
+.hero {
+    background-color: #f8f9fa; /* light gray */
+}
+
+.hero h1 {
+    color: #0d6efd; /* bootstrap primary color */
+}
+
+.hero p {
+    color: #495057; /* secondary text color */
+}
+.products .card {
+  transition: transform 0.3s;
+}
+
+.products .card:hover {
+  transform: translateY(-5px);
+}
+.products .card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.products .card:hover .card-img-top {
+  transform: scale(1.05);
+}
+.products .card {
+  border-radius: 12px;     /* card round */
+  overflow: hidden;       /* image ko card ke andar clip kare */
+}
+
+.products .card-img-top {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;  /* sirf top corners round */
+}
+.products .card {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.footer {
+  background-color: #0d6efd; /* Blue */
+  color: #ffffff;
+  padding-top: 40px;
+}
+
+.footer h5 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  color: #e9f1ff;
+  font-size: 14px;
+}
+
+.footer a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #dbe9ff;
+}
+
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
